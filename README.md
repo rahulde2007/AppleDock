@@ -72,10 +72,8 @@ AppleDock/
 
 ### Clone the repository
 
-Replace `<your-username>` with your GitHub username:
-
 ```bash
-git clone https://github.com/<your-username>/AppleDock.git
+git clone https://github.com/rahulde2007/AppleDock.git
 cd AppleDock
 ```
 
@@ -106,6 +104,8 @@ Then open [http://localhost:8000](http://localhost:8000) in your browser.
 The dock's application items are defined in `index.html`. CSS in `style.css` sizes the icons and animates the hovered item, its nearby siblings, and the tooltips.
 
 When the page loads, `script.js` attaches `mouseenter` and `mouseleave` handlers to each dock item. The handlers add or remove the appropriate classes on the hovered item and its neighbors. The reusable `toggleSiblingClass()` helper checks that a sibling exists before changing its class, so items at the ends of the dock are handled safely.
+
+Although `index.html` includes a GSAP CDN script, the dock interaction is implemented with native JavaScript event handling and CSS transitions.
 
 ## Current Limitations
 
