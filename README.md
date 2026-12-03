@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+ [![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=222)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 </p>
 
 ## Project Preview
@@ -120,10 +120,18 @@ Although `index.html` includes a GSAP CDN script, the dock interaction is implem
 - Replace placeholder links with configurable destinations.
 - Refine responsive behavior for a wider range of screen sizes.
 
-## Author
+<div align="center">
 
-<p align="center">RAHUL DE</p>
+<h2 align="center">Author</h2>
 
-## License
+<p align="center"><strong>RAHUL DE</strong></p>
 
-<p align="center">Distributed under the MIT License. See <a href="LICENSE">LICENSE</a> for details.</p>
+<h2 align="center">License</h2>
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a></p>
+
+<p align="center">Volty is open source and can be used, modified, and distributed under the terms of the <a href="LICENSE">MIT License</a>.</p>
+
+<p align="center"><strong>Created with ❤️ by RAHUL DE</strong></p>
+
+</div>
