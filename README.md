@@ -6,11 +6,13 @@
   A lightweight, interactive dock interface that brings the familiar feel of the macOS app dock to the browser. Hover over an icon to see it magnify, watch nearby icons respond, and reveal the application name.
 </p>
 
+<div align="center">
 
  [![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=222)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
+</div>
 
 ## Project Preview
 
